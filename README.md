@@ -44,3 +44,15 @@ shasum -a 256 Liuying-0.2.15-mac-arm64.zip
 - 安全：本地语音引擎私有目录与空闲断开、登录散列并发闸门、敏感 IPC 来源校验、账号代际隔离、升级备份剥离明文密钥
 - 语音：内置本地 ASR 模型（paraformer / sensevoice / fsmn-vad），安装即可离线转写
 - 已知说明：包未做 Apple 公证，首次打开需按上面步骤放行
+
+## 夸克网盘备用通道
+
+GitHub 直连慢或失败时，用夸克网盘（分享链接在对应 Release 页说明中）。
+
+## 常见问题
+
+**Q: 提示「已损坏，无法打开」？**
+终端执行：`sudo xattr -rd com.apple.quarantine /Applications/流萤.app`，再打开。
+
+**Q: 我的 Mac 是 Intel 芯片能用吗？**
+不能。当前仅支持 Apple Silicon（M1/M2/M3/M4）。Intel 版在路线图中。
